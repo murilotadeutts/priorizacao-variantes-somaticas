@@ -1,0 +1,14 @@
+Par WP068 / WP069  (4 paciente(s) no PoN caseiro)
+
+                                    etapa  variantes
+                                    total       4061
+  codificante ou splicing (HIGH/MODERATE)       1046
+                    rara (MAX_AF <= 0.01)        798
+     fora do PoN caseiro (<= 2 pacientes)        764
+evidência técnica (leituras, VAF, normal)         33
+
+Tiers 1 e 3 (revisar primeiro):
+ Tier SYMBOL    alteracao                                FILTER AD_tumor  VAF_tumor AD_normal  VAF_normal
+    1   TET2 p.Ile1873Thr                                  PASS  226,119       34.5     175,6         3.3
+    1    KIT  p.Asp816Val                                  PASS   150,78       34.2      86,0         0.0
+    3   GNAS  p.Thr225Pro base_qual;normal_artifact;strand_bias    78,19       19.6      34,3         8.1

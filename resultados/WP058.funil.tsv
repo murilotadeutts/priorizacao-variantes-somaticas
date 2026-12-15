@@ -1,0 +1,6 @@
+etapa	variantes
+total	4241
+codificante ou splicing (HIGH/MODERATE)	1155
+rara (MAX_AF <= 0.01)	857
+fora do PoN caseiro (<= 2 pacientes)	828
+evidência técnica (leituras, VAF, normal)	40

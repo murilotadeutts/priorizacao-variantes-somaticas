@@ -1,0 +1,41 @@
+Tier	SYMBOL	alteracao	HGVSp	HGVSc	Consequence	IMPACT	FILTER	CHROM	POS	REF	ALT	AD_tumor	VAF_tumor	AD_normal	VAF_normal	MAX_AF	CLIN_SIG	pacientes_PoN
+2	POT1	p.Lys39Glu	NP_056265.2:p.Lys39Glu	NM_015450.3:c.115A>G	missense_variant	MODERATE	PASS	chr7	124892275	T	C	125,60	32.4	100,3	2.9			1
+2	NOL4L	p.Thr503Met	NP_001243727.1:p.Thr503Met	NM_001256798.2:c.1508C>T	missense_variant	MODERATE	PASS	chr20	32452996	G	A	61,5	7.6	35,0	0.0	5.783e-05		0
+3	ASXL1	p.Gly646TrpfsTer12	NP_056153.2:p.Gly646TrpfsTer12	NM_015338.6:c.1934dup	frameshift_variant	HIGH	germline;normal_artifact	chr20	32434638	A	AG	25,24	49.0	35,3	7.9	0.001739	likely_pathogenic&pathogenic	2
+3	CALR	p.Leu367ThrfsTer46	NP_004334.1:p.Leu367ThrfsTer46	NM_004343.4:c.1099_1150del	frameshift_variant	HIGH	map_qual	chr19	12943750	AGCAGAGGCTTAAGGAGGAGGAAGAAGACAAGAAACGCAAAGAGGAGGAGGAG	A	28,11	28.2	31,0	0.0	6.55e-05	pathogenic	0
+4	COL6A3	p.Arg1886His	NP_004360.2:p.Arg1886His	NM_004369.4:c.5657G>A	missense_variant	MODERATE	normal_artifact	chr2	237365879	C	T	85,79	48.2	88,5	5.4	0.000956	likely_benign	1
+4	VWA7	p.Glu791Gly	NP_079534.2:p.Glu791Gly	NM_025258.3:c.2372A>G	missense_variant	MODERATE	base_qual;map_qual;normal_artifact;strand_bias	chr6	31766010	T	C	55,15	21.4	31,3	8.8	0.004031		1
+4	SKI	c.969+2T>G		NM_003036.4:c.969+2T>G	splice_donor_variant	HIGH	base_qual;normal_artifact;strand_bias;weak_evidence	chr1	2229737	T	G	96,26	21.3	75,8	9.6			1
+4	MUC6	p.Pro1634His	NP_005952.2:p.Pro1634His	NM_005961.3:c.4901C>A	missense_variant	MODERATE	clustered_events;haplotype;map_qual	chr11	1017900	G	T	56,15	21.1	22,0	0.0	0.005975		1
+4	PCMTD1	p.Asp311Asn	NP_443169.2:p.Asp311Asn	NM_052937.4:c.930_931delinsAA	missense_variant	MODERATE	clustered_events;map_qual;normal_artifact	chr8	51820494	CC	TT	62,16	20.5	47,4	7.8			1
+4	MRPL38	p.Asp276Ala	NP_115867.2:p.Asp276Ala	NM_032478.4:c.827A>C	missense_variant	MODERATE	base_qual;normal_artifact;strand_bias;weak_evidence	chr17	75899558	T	G	54,13	19.4	32,2	5.9	0.002565		1
+4	ROBO3	c.487+2T>G		NM_022370.4:c.487+2T>G	splice_donor_variant	HIGH	base_qual;normal_artifact;strand_bias;weak_evidence	chr11	124869130	T	G	85,20	19.0	38,3	7.3	0.002585		1
+4	MAST3	p.Leu945Pro	NP_001380433.1:p.Leu945Pro	NM_001393504.1:c.2834T>C	missense_variant	MODERATE	base_qual;normal_artifact;weak_evidence	chr19	18145024	T	C	40,9	18.4	21,2	8.7	6.933e-05		1
+4	SETBP1	p.Asp1269Gly	NP_056374.2:p.Asp1269Gly	NM_015559.3:c.3806A>G	missense_variant	MODERATE	base_qual;normal_artifact;strand_bias;weak_evidence	chr18	44953146	A	G	110,22	16.7	71,5	6.6	0.00817		2
+4	ZC3H4	p.Thr1007Pro	NP_055983.1:p.Thr1007Pro	NM_015168.2:c.3019A>C	missense_variant	MODERATE	base_qual;strand_bias;weak_evidence	chr19	47067249	T	G	26,5	16.1	16,0	0.0			0
+4	IGF2R	c.3886+2T>G		NM_000876.4:c.3886+2T>G	splice_donor_variant	HIGH	base_qual;haplotype;strand_bias;weak_evidence	chr6	160063632	T	G	53,10	15.9	27,1	3.6	0.001089		2
+4	C2CD3	p.Cys1754Gly	NP_001273506.1:p.Cys1754Gly	NM_001286577.2:c.5260T>G	missense_variant	MODERATE	base_qual;normal_artifact;strand_bias;weak_evidence	chr11	74049438	A	C	63,11	14.9	34,2	5.6			1
+4	EHMT1	p.Val280Phe	NP_079033.4:p.Val280Phe	NM_024757.5:c.838G>T	missense_variant	MODERATE	base_qual;normal_artifact;strand_bias;weak_evidence	chr9	137743385	G	T	57,10	14.9	34,2	5.6	0.003785		1
+4	SCAND1	p.Ser133Pro	NP_361012.3:p.Ser133Pro	NM_033630.3:c.397T>C	missense_variant	MODERATE	base_qual;strand_bias;weak_evidence	chr20	35953888	A	G	72,11	13.3	31,0	0.0			0
+4	WDR6	p.Ala179Gly	NP_060501.4:p.Ala179Gly	NM_018031.6:c.536C>G	missense_variant	MODERATE	base_qual;haplotype;normal_artifact;strand_bias	chr3	49012070	C	G	99,15	13.2	61,2	3.2	0.007194		1
+4	TMEM95	p.Leu176Phe	NP_001307365.1:p.Leu176Phe	NM_001320436.2:c.528G>T	missense_variant	MODERATE	base_qual;clustered_events;normal_artifact;strand_bias	chr17	7356629	G	T	152,23	13.1	92,6	6.1	0.005319		1
+4	CDCA8	p.Ser164Ter	NP_001243804.1:p.Ser164Ter	NM_001256875.2:c.491C>A	stop_gained&splice_region_variant	HIGH	strand_bias	chr1	37703254	C	A	65,9	12.2	43,1	2.3	0.0005934		1
+4	FLG	p.Phe1311Ser	NP_002007.1:p.Phe1311Ser	NM_002016.2:c.3932T>C	missense_variant	MODERATE	clustered_events;map_qual;normal_artifact	chr1	152310954	A	G	59,8	11.9	33,1	2.9	0.006441		1
+4	NGLY1	c.1425+2T>G		NM_018297.4:c.1425+2T>G	splice_donor_variant	HIGH	base_qual;normal_artifact;strand_bias;weak_evidence	chr3	25732317	A	C	196,26	11.7	110,6	5.2	0.0		1
+4	DCHS1	p.Leu33del	NP_003728.1:p.Leu33del	NM_003737.4:c.97_99del	inframe_deletion	MODERATE	normal_artifact;slippage	chr11	6641514	CCAG	C	72,9	11.1	41,1	2.4	0.007899		2
+4	MUC21	p.Ser174Ter	NP_001010909.2:p.Ser174Ter	NM_001010909.5:c.521_555del	frameshift_variant	HIGH	clustered_events;haplotype;map_qual;normal_artifact	chr6	30986695	TCCAGTGGGGCCAGCACAGCCACCAACTCTGAGTCC	T	120,15	11.1	69,4	5.5			1
+4	C19orf44	p.Pro337Arg	NP_115583.1:p.Pro337Arg	NM_032207.4:c.1010C>G	missense_variant	MODERATE	base_qual;map_qual;normal_artifact;strand_bias;weak_evidence	chr19	16503315	C	G	96,11	10.3	59,2	3.3	0.0		1
+4	PCMTD1	p.Asp319Gly	NP_443169.2:p.Asp319Gly	NM_052937.4:c.956A>G	missense_variant	MODERATE	clustered_events;map_qual;normal_artifact	chr8	51820469	T	C	47,5	9.6	34,1	2.9	0.0004051		1
+4	TREML2	p.Val50Met	NP_079083.2:p.Val50Met	NM_024807.4:c.148G>A	missense_variant	MODERATE	clustered_events;fragment;map_qual;normal_artifact	chr6	41198337	C	T	157,16	9.2	116,5	4.1	0.008989		2
+4	MUC6	p.Arg1792Lys	NP_005952.2:p.Arg1792Lys	NM_005961.3:c.5375G>A	missense_variant	MODERATE	clustered_events;normal_artifact;strand_bias	chr11	1017426	C	T	164,15	8.4	92,2	2.1	0.0003303		1
+4	FLG	p.Arg1299Gly	NP_002007.1:p.Arg1299Gly	NM_002016.2:c.3895C>G	missense_variant	MODERATE	clustered_events;haplotype;map_qual;normal_artifact	chr1	152310991	G	C	79,7	8.1	48,1	2.0	6.351e-05		1
+4	PGAP1	p.Gln200Lys	NP_079265.2:p.Gln200Lys	NM_024989.4:c.598C>A	missense_variant	MODERATE	base_qual;strand_bias;weak_evidence	chr2	196912933	G	T	79,7	8.1	42,1	2.3	0.004343		1
+4	FLG	p.Ser1298Ala	NP_002007.1:p.Ser1298Ala	NM_002016.2:c.3892T>G	missense_variant	MODERATE	clustered_events;haplotype;map_qual;normal_artifact	chr1	152310994	A	C	80,7	8.0	48,1	2.0	0.0007668		1
+4	MPST	p.Arg204Gly	NP_066949.2:p.Arg204Gly	NM_021126.8:c.610C>G	missense_variant	MODERATE	base_qual;map_qual;normal_artifact;strand_bias;weak_evidence	chr22	37024765	C	G	150,13	8.0	104,3	2.8	0.0002358		1
+4	MUC12	p.Gly4358Ser	NP_001157934.1:p.Gly4358Ser	NM_001164462.2:c.13072G>A	missense_variant	MODERATE	map_qual;normal_artifact	chr7	101003635	G	A	127,11	8.0	61,1	1.6	0.0008601		1
+4	MUC17	p.Thr1808Asn	NP_001035194.1:p.Thr1808Asn	NM_001040105.2:c.5423C>A	missense_variant	MODERATE	clustered_events;haplotype;map_qual;normal_artifact	chr7	101036839	C	A	172,12	6.5	114,3	2.6	0.003		2
+4	MUC17	p.Met1807Thr	NP_001035194.1:p.Met1807Thr	NM_001040105.2:c.5420T>C	missense_variant	MODERATE	clustered_events;haplotype;map_qual;normal_artifact	chr7	101036836	T	C	177,12	6.3	118,3	2.5	0.003		2
+4	SEC63	p.Lys529ArgfsTer4	NP_009145.1:p.Lys529ArgfsTer4	NM_007214.5:c.1586del	frameshift_variant	HIGH	normal_artifact;slippage;weak_evidence	chr6	107893569	CT	C	90,5	5.3	47,1	2.1	0.001036		1
+4	MUC16	p.Val13468Ile	NP_001388430.1:p.Val13468Ile	NM_001401501.1:c.40401_40402inv	missense_variant	MODERATE	clustered_events;haplotype;map_qual;normal_artifact;strand_bias	chr19	8891960	CA	TG	110,6	5.2	52,1	1.9			1
+4	ADGRE2	p.Thr144Pro	NP_038475.2:p.Thr144Pro	NM_013447.4:c.429_430delinsTC	missense_variant	MODERATE	base_qual;clustered_events;haplotype;map_qual;strand_bias	chr19	14767035	TG	GA	92,5	5.2	35,0	0.0			0
+4	ADGRE2	p.Thr135Pro	NP_038475.2:p.Thr135Pro	NM_013447.4:c.403A>C	missense_variant	MODERATE	base_qual;clustered_events;haplotype;map_qual;strand_bias	chr19	14767062	T	G	96,5	5.0	50,0	0.0			0

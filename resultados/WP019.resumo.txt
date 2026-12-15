@@ -1,0 +1,14 @@
+Par WP019 / WP020  (4 paciente(s) no PoN caseiro)
+
+                                    etapa  variantes
+                                    total       6621
+  codificante ou splicing (HIGH/MODERATE)       1702
+                    rara (MAX_AF <= 0.01)       1344
+     fora do PoN caseiro (<= 2 pacientes)       1308
+evidência técnica (leituras, VAF, normal)        157
+
+Tiers 1 e 3 (revisar primeiro):
+ Tier SYMBOL   alteracao                           FILTER AD_tumor  VAF_tumor AD_normal  VAF_normal
+    1   JAK2 p.Val617Phe                             PASS    66,87       56.9      86,1         1.1
+    1  SRSF2  p.Pro95His                             PASS  161,123       43.3     127,0         0.0
+    3  KMT2C p.Gly315Cys clustered_events;normal_artifact    122,8        6.2      72,2         2.7

@@ -1,0 +1,13 @@
+Par WP058 / WP059  (4 paciente(s) no PoN caseiro)
+
+                                    etapa  variantes
+                                    total       4241
+  codificante ou splicing (HIGH/MODERATE)       1155
+                    rara (MAX_AF <= 0.01)        857
+     fora do PoN caseiro (<= 2 pacientes)        828
+evidência técnica (leituras, VAF, normal)         40
+
+Tiers 1 e 3 (revisar primeiro):
+ Tier SYMBOL          alteracao                   FILTER AD_tumor  VAF_tumor AD_normal  VAF_normal
+    3  ASXL1 p.Gly646TrpfsTer12 germline;normal_artifact    25,24       49.0      35,3         7.9
+    3   CALR p.Leu367ThrfsTer46                 map_qual    28,11       28.2      31,0         0.0
