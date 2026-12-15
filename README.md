@@ -1,6 +1,6 @@
 # Priorização de variantes somáticas em exomas tumor/normal
 
-![Python](https://img.shields.io/badge/Python-3-blue) ![pandas](https://img.shields.io/badge/pandas-tabelas-yellow) ![pytest](https://img.shields.io/badge/testes-pytest-green) ![VEP](https://img.shields.io/badge/entrada-VCF%20anotado%20pelo%20VEP-orange)
+[![testes](https://github.com/murilotadeutts/priorizacao-variantes-somaticas/actions/workflows/testes.yml/badge.svg)](https://github.com/murilotadeutts/priorizacao-variantes-somaticas/actions/workflows/testes.yml) ![Python](https://img.shields.io/badge/Python-3-blue) ![pandas](https://img.shields.io/badge/pandas-tabelas-yellow) ![pytest](https://img.shields.io/badge/testes-pytest-green) ![VEP](https://img.shields.io/badge/entrada-VCF%20anotado%20pelo%20VEP-orange)
 
 Ferramenta de linha de comando que leva um exoma tumor/normal anotado pelo VEP (milhares de variantes) a uma lista curta para revisão, organizada nos **4 Tiers de revisão** usados em análise somática. Desenvolvida na **Pós-graduação em Bioinformática Aplicada à Genômica Médica** (Hospital Israelita Albert Einstein, 2026) e testada nos exomas de neoplasias mieloides do Projeto LMA Brasil.
 
@@ -89,6 +89,10 @@ tests/          testes com VCF sintético (pytest)
 listas/         listas de genes (hematopoiese clonal, mielofibrose, mastócitos)
 resultados/     saídas dos 4 pacientes
 ```
+
+## Licença
+
+Código sob licença [MIT](LICENSE). Os dados e as listas de genes pertencem às fontes citadas abaixo.
 
 ## Créditos
 
